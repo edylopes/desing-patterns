@@ -1,0 +1,18 @@
+{
+    "compilerOptions": {
+        "module": "commonjs",
+        "target": "ESNext",
+        "moduleResolution": "Node", // Usado pelo Node.js
+        "rootDir": "./src", // Diretório onde ficam os arquivos TypeScript
+        "outDir": "./dist", // Diretório de saída dos arquivos compilados
+        "strict": true, // Ativa todas as opções de checagem estrita
+        "esModuleInterop": true, // Permite importações do estilo `import fs from 'fs'`
+        "forceConsistentCasingInFileNames": true, // Impede diferenças de maiúsculas/minúsculas
+        "skipLibCheck": true, // Ignora verificação de tipos em arquivos da node_modules
+        "types": ["vitest/globals", "node"],
+        "noEmit": true,
+        "allowJs": true
+    },
+    "include": ["src", "test"],
+    "exclude": ["node_modules", "test"]
+}

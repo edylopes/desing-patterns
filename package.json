@@ -1,0 +1,21 @@
+{
+    "name": "youtubebranas",
+    "version": "1.0.0",
+    "description": "ddd-youtube-rodrigo-branas",
+    "main": "index.js",
+    "scripts": {
+        "clean": "rimraf dist",
+        "test": "vitest run",
+        "build": "tsc -p tsconfig.json",
+        "start": "node dist/index.js",
+        "dev": "ts-node src/index.ts"
+    },
+    "author": "Edy",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/node": "^24.0.13",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.8.3",
+        "vitest": "^3.2.4"
+    }
+}
